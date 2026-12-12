@@ -78,7 +78,6 @@ aparat-playlist-downloader/
 │
 ├── aparat_downloader.py
 ├── README.md
-└── requirements.txt
 ```
 ## رفع خطاهای احتمالی
 
