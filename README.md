@@ -17,8 +17,6 @@
 - Python 3.11 to update
 - کتابخانه Python به نام `requests`
 
-##Add Python to PATH** را فعال کنید.
-
 ### پروژه
 
 وارد پوشه پروژه شوید:
